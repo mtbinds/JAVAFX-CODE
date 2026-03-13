@@ -1,0 +1,39 @@
+/* src/main/resources/com/example/tp1/app.css */
+
+.root-container {
+    -fx-background-color: linear-gradient(to bottom, #f8fbff, #eaf2ff);
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.app-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1d3557;
+}
+
+.name-field {
+    -fx-pref-width: 260px;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #b8c7e0;
+}
+
+.primary-button {
+    -fx-background-color: #2f6fed;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 18px;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1f5bd1;
+    -fx-cursor: hand;
+}
+
+.result-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2b2d42;
+}

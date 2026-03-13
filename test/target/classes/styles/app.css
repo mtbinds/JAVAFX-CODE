@@ -1,0 +1,14 @@
+.root {
+    -fx-font-family: "Arial";
+    -fx-padding: 16;
+}
+
+.label-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.primary-button {
+    -fx-background-color: #2d6cdf;
+    -fx-text-fill: white;
+}
